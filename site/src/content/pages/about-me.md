@@ -1,7 +1,7 @@
 ---
-title: "Hello, I am Diamond Solomon"
-description: "Hello, I am Diamond Solomon — wife, mother and chef of my household. Welcome to my blog."
-image: "/img/2-1-r8s02ozo5aunjn16vhadwgmcokbprqp5ypq7t5zg9s.png"
+title: 'Hello, I am Diamond Solomon'
+image: /img/2-1-r8s02ozo5aunjn16vhadwgmcokbprqp5ypq7t5zg9s.png
+description: 'Hello, I am Diamond Solomon — wife, mother and chef of my household. Welcome to my blog.'
 ---
 
 Welcome to my blog. I am Diamond Solomon. This blog was created to share the knowledge that God has given to me with you. MarriageMotherhoodMeals was inspired by the many roles I display in my household. To be a wife, mother, and chef (of my household) is such a joy and honor. I wouldn't trade these moments for anything else. As you read posts or enjoy recipes, I pray that you too would find joy in the roles God has placed you in.
@@ -14,7 +14,7 @@ I have been married to my husband for 8 years. We met at a Christian sports camp
 
 ### Motherhood
 
-Since I was young I've desired to have children. As I grew, I would babysit or nanny for other families which grew my desire even more. When we had our first child about 1 1/2 years after getting married, I knew I wanted to stay home with our children. Psalm 127:3 says "Behold, children are a heritage from the Lord, the fruit of the womb a reward." I believed this to be true as we continue to have children again and again. Our children are ages 6, 5, 3 and 1. As we continue to have children our goal is to raise them to honor and glorify God in everything, that they would be ready to spread Him who created us to all nations. [Check out more about what we do as a family here.](/category/motherhood/)
+Since I was young I've desired to have children. As I grew, I would babysit or nanny for other families which grew my desire even more. When we had our first child about 1 1/2 years after getting married, I knew I wanted to stay home with our children. Psalm 127:3 says "Behold, children are a heritage from the Lord, the fruit of the womb a reward." I believed this to be true as we continue to have children again and again. Our children are ages 8, 6, 5, 3 and 8 months. As we continue to have children our goal is to raise them to honor and glorify God in everything, that they would be ready to spread Him who created us to all nations. [Check out more about what we do as a family here.](/category/motherhood/)
 
 ![](/img/PXL_20250711_165133184.PORTRAIT.jpg)
 
