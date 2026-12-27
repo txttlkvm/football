@@ -29,6 +29,8 @@ Sweet potato hash
 
 Avocado Toast
 
+![](/img/PXL_20260920_153224351.PORTRAIT.jpg)
+
 Spinach and cheese Roll ups
 
 ![](/img/PXL_20261022_210820381.jpg)
