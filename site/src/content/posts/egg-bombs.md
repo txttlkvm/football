@@ -1,6 +1,7 @@
 ---
 title: Egg Bombs
 draft: true
+image: /img/PXL_20261212_232117757.PORTRAIT.jpg
 categories: []
 date: 2026-12-21T14:49:31.738Z
 featured: false
@@ -12,7 +13,7 @@ As I've grown older, I am understanding the importance of savory, healthy foods 
 
 If you are in a season of motherhood with little children you understand when I say that they watch everything that you do. From the things that you eat to the things that you watch and even chasing you down when you go to the restroom. They are curious and crave knowledge. Let's teach them what is good and right and first let's start with what's on their plate (and YOURS) in the morning.
 
-Let's talk ingredients! Eating whole foods is what's key. Fruits, nuts, grains, vegetables, legumes, and minimally processed meats. When I think about what I need in the morning in a meal, I consider a grain, protein, fat, fruit and vegetables. I am not a doctor so if there are special dietary restrictions you have please refer to your doctor. 
+Let's talk ingredients! Eating whole foods is what's key. Fruits, nuts, grains, vegetables, legumes, and minimally processed meats. When I think about what I need in the morning in a meal, I consider a grain, protein, fat, fruit and vegetables. I am not a doctor so if there are special dietary restrictions you have please refer to your doctor.
 
 As a family of seven we strive to keep everyone healthy
 
